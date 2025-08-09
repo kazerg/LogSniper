@@ -1,0 +1,1 @@
+LogSniper es una herramienta de línea de comandos diseñada para analistas de Blue Team. Permite detectar intentos sospechosos de acceso fallido en archivos de log SSH (como auth.log), generando alertas en tiempo real y sugerencias automáticas de reglas de firewall para mitigar ataques como fuerza bruta.
